@@ -56,14 +56,14 @@ Hasil nyata diisi berdasarkan pengujian langsung aplikasi. Kolom hasil nyata tid
 
 | No. | Input | Hasil Diharapkan | Hasil Nyata | Lapisan yang Menangkap |
 |---|---|---|---|---|
-| 1 | MAGE level 60 | Karakter diterima | Belum diuji | Model - Character |
-| 2 | MAGE level 61 | Ditolak, maksimal level 60 | Belum diuji | Model - Character |
-| 3 | WARRIOR level 99 | Karakter diterima | Belum diuji | Model - Character |
-| 4 | Level 100 | Ditolak, level 1-99 | Belum diuji | Model - Character |
-| 5 | Total karakter 20 | Karakter ke-20 diterima | Belum diuji | Model - CharacterManager |
-| 6 | Total karakter 21 | Ditolak, maksimal 20 | Belum diuji | Model - CharacterManager |
-| 7 | Role berjumlah 5 | Karakter ke-5 diterima | Belum diuji | Model - CharacterManager |
-| 8 | Role berjumlah 6 | Ditolak, maksimal 5 per role | Belum diuji | Model - CharacterManager |
+| 1 | MAGE level 60 | Karakter diterima | Berhasil, karakter diterima | Model - Character |
+| 2 | MAGE level 61 | Ditolak, maksimal level 60 | Berhasil, input ditolak | Model - Character |
+| 3 | WARRIOR level 99 | Karakter diterima | Berhasil, karakter diterima | Model - Character |
+| 4 | Level 100 | Ditolak, level 1-99 | Berhasil, input ditolak | Model - Character |
+| 5 | Total karakter 20 | Karakter ke-20 diterima | Berhasil, karakter diterima | Model - CharacterManager |
+| 6 | Total karakter 21 | Ditolak, maksimal 20 | Berhasil, input ditolak | Model - CharacterManager |
+| 7 | Role berjumlah 5 | Karakter ke-5 diterima | Berhasil, karakter diterima | Model - CharacterManager |
+| 8 | Role berjumlah 6 | Ditolak, maksimal 5 per role | Berhasil, input ditolak | Model - CharacterManager |
 
 ## 5. Kesimpulan
 
