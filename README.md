@@ -71,4 +71,4 @@ Seluruh skenario pengujian berhasil dijalankan melalui `Main.java`.
 
 ## Analisis Desain (Bagian D)
 
-Google Docs: **(https://docs.google.com/document/d/1yYdo21ZE7nsQV2AhI6MQIll55f2BvhbNuB61EUNBLZk/edit?tab=t.0)**
+Google Docs: **https://docs.google.com/document/d/1a4p4njjdctsxlZvkg8eX1nAcT8bV5sf6fG6Ndi1qgsA/edit?tab=t.0**
