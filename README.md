@@ -71,7 +71,7 @@ Mini-Challenge menunjukkan bahwa validasi khusus MAGE dapat diletakkan di Model 
 
 ### 6. Google Docs – Bagian D
 
-Link Google Docs: (https://docs.google.com/document/d/1-JaRKtNzQc1xXzvFG3SHxZ1jcrnBT79qrUipQl1pBtk/edit?tab=t.0)
+Link Google Docs: https://docs.google.com/document/d/1IZyheDRxIXgDQmSuWJdKxOvqSJnevLUrx9J8M-x05j0/edit?tab=t.0
 
 ## Identitas Mahasiswa
 
